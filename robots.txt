@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theibrahimmalik.com/sitemap-index.xml
